@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Wall - Join the Community</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🧗 Good Wall</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#facts">Fun Facts</a></li>
+                <li><a href="#why-join">Why Join</a></li>
+                <li><a href="#membership">Membership</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Good Wall</h1>
+            <p>Reach New Heights - Climb, Challenge, Conquer!</p>
+            <button class="cta-button" onclick="scrollToSection('membership')">Join Now</button>
+        </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section id="facts" class="facts-section">
+        <div class="container">
+            <h2>🎯 Amazing Wall Climbing Facts</h2>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-number">01</div>
+                    <h3>Full Body Workout</h3>
+                    <p>Climbing engages 90% of your muscles, including core, arms, legs, and back - the most efficient workout!</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">02</div>
+                    <h3>Problem Solving</h3>
+                    <p>Each climb is a puzzle! It improves cognitive skills, strategic thinking, and mental resilience.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">03</div>
+                    <h3>Burns Calories Fast</h3>
+                    <p>One hour of climbing burns 700+ calories - more than running on a treadmill!</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">04</div>
+                    <h3>Stress Relief</h3>
+                    <p>Climbing releases endorphins and reduces cortisol, making it a natural mood booster.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">05</div>
+                    <h3>Community Bonding</h3>
+                    <p>Climbers support each other, creating lifelong friendships and a positive community vibe.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-number">06</div>
+                    <h3>Beginner Friendly</h3>
+                    <p>No experience needed! Routes for all levels ensure everyone can start climbing today.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Join Section -->
+    <section id="why-join" class="why-join-section">
+        <div class="container">
+            <h2>💪 Why Join Good Wall?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🏆</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from certified professionals who are passionate about climbing and your progress.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌟</div>
+                    <h3>Premium Equipment</h3>
+                    <p>State-of-the-art climbing walls with regularly updated routes and safe, top-quality gear.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Supportive Community</h3>
+                    <p>Join hundreds of climbers who encourage and celebrate each other's achievements.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Track Progress</h3>
+                    <p>Monitor your improvement with our member app and achievement system.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎉</div>
+                    <h3>Events & Competitions</h3>
+                    <p>Participate in monthly challenges, competitions, and social climbing events.</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💎</div>
+                    <h3>Flexible Membership</h3>
+                    <p>Choose plans that fit your lifestyle - from casual to professional climbing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="membership-section">
+        <div class="container">
+            <h2>🎫 Membership Plans</h2>
+            <div class="membership-cards">
+                <div class="membership-card">
+                    <div class="card-header">Starter</div>
+                    <div class="price">$49<span>/month</span></div>
+                    <ul class="features">
+                        <li>✓ 8 visits per month</li>
+                        <li>✓ Access to all routes</li>
+                        <li>✓ Community access</li>
+                        <li>✓ Monthly newsletter</li>
+                    </ul>
+                    <button class="join-button" onclick="handleJoin('Starter')">Choose Plan</button>
+                </div>
+                <div class="membership-card featured">
+                    <div class="card-header">Pro</div>
+                    <div class="price">$99<span>/month</span></div>
+                    <ul class="features">
+                        <li>✓ Unlimited visits</li>
+                        <li>✓ All exclusive routes</li>
+                        <li>✓ Private coaching (2x/month)</li>
+                        <li>✓ Member events</li>
+                        <li>✓ 20% gear discount</li>
+                    </ul>
+                    <button class="join-button" onclick="handleJoin('Pro')">Choose Plan</button>
+                </div>
+                <div class="membership-card">
+                    <div class="card-header">Elite</div>
+                    <div class="price">$149<span>/month</span></div>
+                    <ul class="features">
+                        <li>✓ Unlimited visits</li>
+                        <li>✓ Private coaching (unlimited)</li>
+                        <li>✓ Competition entry</li>
+                        <li>✓ VIP events access</li>
+                        <li>✓ 30% gear discount</li>
+                        <li>✓ Personal trainer</li>
+                    </ul>
+                    <button class="join-button" onclick="handleJoin('Elite')">Choose Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>📞 Get in Touch</h2>
+            <div class="contact-content">
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Email:</strong> info@goodwall.com</p>
+                    <p><strong>Phone:</strong> (555) 123-4567</p>
+                    <p><strong>Address:</strong> 123 Climbing Street, Adventure City, AC 12345</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">▶️</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Good Wall. All rights reserved. | Reach New Heights Together!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
